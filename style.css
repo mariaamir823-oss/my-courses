@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    line-height: 1.6;
+}
+
+.navbar {
+    background-color: #1a2a6c;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #fdbb2d;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-right: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #fdbb2d;
+}
+
+.hero {
+    background: linear-gradient(rgba(26, 42, 108, 0.7), rgba(26, 42, 108, 0.7)), 
+                url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.btn-main {
+    background-color: #fdbb2d;
+    border: none;
+    padding: 12px 30px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 25px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    background-color: #b21f1f;
+    color: white;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #1a2a6c;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card-icon {
+    font-size: 40px;
+    color: #3498db;
+    margin-bottom: 15px;
+}
+
+.progress-container {
+    background-color: #e0e0e0;
+    border-radius: 20px;
+    margin-top: 20px;
+    height: 20px;
+}
+
+.progress-bar {
+    background-color: #2ecc71;
+    height: 100%;
+    border-radius: 20px;
+    color: white;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer {
+    background-color: #1a2a6c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+/* تنسيق الجدول */
+.course-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+    margin-bottom: 30px;
+}
+
+.course-table th {
+    background-color: #003380;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.course-table td {
+    background-color: #f8f9fa;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #dee2e6;
+}
+
+.task-form-card {
+    background-color: white;
+    border-radius: 25px;
+    padding: 30px;
+    max-width: 450px;
+    margin: 40px auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border: 1px solid #dee2e6;
+    font-family: Arial, sans-serif;
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.form-header h2 {
+    color: #003380; /* لون الموقع الكحلي */
+    margin: 10px 0;
+}
+
+.input-group {
+    margin-bottom: 15px;
+    text-align: left; /* تحويل المحاذاة لليسار عشان الإنجليزي */
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #003380;
+}
+
+.input-group input, .input-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #003380; /* حدود كحلي خفيفة */
+    border-radius: 10px;
+}
+
+.btn-add {
+    flex: 2;
+    background-color: #003380; /* زرار كحلي */
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-cancel {
+    flex: 1;
+    background-color: #f8f9fa;
+    color: #003380;
+    border: 1px solid #003380;
+    padding: 12px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+/* --- Contact Page Styles --- */
+.contact-card {
+    background-color: white;
+    border-radius: 25px;
+    padding: 30px;
+    max-width: 500px;
+    margin: 40px auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border: 1px solid #dee2e6;
+}
+
+.btn-send {
+    width: 100%;
+    background-color: #003380; /* لون الموقع الكحلي */
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn-send:hover {
+    background-color: #002255;
+}
+.main-footer {
+    background-color: #ff9800; /* لون برتقاني صريح */
+    color: rgb(8, 0, 0);
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+    font-weight: bold;
+}
